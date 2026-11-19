@@ -586,7 +586,8 @@ a, button, input, label, summary { touch-action: manipulation; }
   .footer-grid { grid-template-columns: 1fr; }
   .footer-bottom { flex-direction: column; }
   .anchor-list { gap: var(--s-8); }
-  .hero--short .hero__display { display: none; }
+  /* No celular a palavra gigante do hero sai: o título abre o hero */
+  .hero__display { display: none; }
   .btn { padding-inline: var(--s-20); letter-spacing: .07em; }
   .solution__body, .cta__text, .panel-dark__text, .coverage__text { min-width: 0; }
   .footer-display { font-size: 13.5vw; }
